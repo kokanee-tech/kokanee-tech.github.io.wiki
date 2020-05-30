@@ -6,13 +6,17 @@ Please add the "bug" label to the issue.
 In the issue description, please start with a brief description of the problem.
 For example: "When I navigate to the page, the speaker icon indicates that audio is not muted and I can hear the motor noise."
 
-Detailed information is very helpful, such as:
+Detailed information is also very helpful, such as:
 - the name and version of the browser you are using
 - the operating system and hardware
 - whether the issue is reproducible
 - steps to reproduce the issue
 - the expected result
 - the actual result that you observed.
+
+Issue descriptions in GitHub are written using Markdown.
+There are many great references (like [this](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)) for using the Markdown format.
+As you write your description, you can preview it at any time using the "Preview" tab.
 
 You can use the following example as a template for consistency:
 
