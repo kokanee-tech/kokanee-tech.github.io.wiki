@@ -12,10 +12,11 @@ Detailed information is also very helpful, such as:
 - whether the issue is reproducible
 - steps to reproduce the issue
 - the expected result
-- the actual result that you observed.
+- the actual result that you observed
+- whether any errors occurred in the [[browser console|Viewing the browser console]].
 
 Issue descriptions in GitHub are written using Markdown.
-There are many great references (like [this](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)) for using the Markdown format.
+There are many Markdown references like [this](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax).
 As you write your description, you can preview it at any time using the "Preview" tab.
 
 You can use the following example as a template for consistency:
@@ -41,3 +42,6 @@ Yes
 ### Actual Result
 - Speaker icon shows 2 sound waves
 - Audio is not muted
+
+### Additional Information
+- Please see attached copy of browser log
